@@ -29,7 +29,7 @@ STIX firmware (`2.3.9-STIX-v4.2`) is built cleanly on top of official stock `2.3
 | RC Filter (Smooth / Jitter) | Not available | Bipolar `-100` to `+100` per stick (smooth low-pass or 7-pattern jitter) |
 | Velocity-Adaptive Micro-Stability | Not available | Keeps slow micro-aim steady, drops smoothing to 0 ms on fast flicks |
 | Target Circularity | Fixed | Adjustable `0.0%` – `15.0%` per stick |
-| Stick Precision (Bit-Depth) | Single shared setting (8–12 bit) | Independent 4-zone radial bit-depth (`4–16 bit`) per stick |
+| Stick Precision (Bit-Depth) | Single shared setting (8–12 bit) | Independent 4-zone radial bit-depth (`8–12 bit`) per stick |
 | Hardware Turbo & Latch | Basic | On-chip 1–60 Hz Turbo & toggle-hold Latch (works on L4/R4/L5/R5 too) |
 | Trigger Rapid Trigger | Basic trigger stops | On-chip Hall-Effect dynamic reset Rapid Trigger on LT & RT |
 | Stock Recovery | Separate tool | Official Stock `2.3.9` bundled inside STIX for 1-click restore anytime |
