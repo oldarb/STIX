@@ -30,7 +30,7 @@ STIX firmware is built on top of official GameSir `2.3.9` without altering any s
 | Flick-Safe Smoothing | None | Steadies slow micro-aiming while dropping smoothing to `0 ms` on fast flicks |
 | Target Circularity | Fixed | Adjustable `0.0% – 15.0%` per stick (round vs. square outer feel) |
 | Turbo & Latch | Basic | Hardware Turbo (`1–60 Hz`) and toggle-hold Latch, including `L4/R4/L5/R5` |
-| Rapid Trigger | Basic trigger stops | Dynamic lift-to-reset Rapid Trigger on `LT` and `RT` with adjustable sensitivity |
+| Rapid Trigger | Basic trigger controls | Dynamic lift-to-reset Rapid Trigger on `LT` and `RT` with adjustable sensitivity |
 | Stock Recovery | Separate tool | Official stock `2.3.9` built into STIX for 1-click restore anytime |
 
 ---
