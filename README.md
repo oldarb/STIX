@@ -1,5 +1,9 @@
 # STIX
 
+**WEB VERSION** **https://stixcontroller.netlify.app/** **FIRMWARE DOWNLOAD AND UPDATE IS REQUIRED FOR ALL FEATURES TO WORK** 
+
+Some features are limited to the desktop app, have issues? DM me on TikTok @bradlo_
+
 Custom firmware and Windows configurator for the **GameSir G7 Pro 8K PC**.
 
 STIX lets you tune your sticks, triggers, buttons, and profiles, then save everything directly to the controller's built-in memory. Once you click **Save to Controller**, you can close STIX completely and your settings stay on the controller even if you unplug it or use another PC.
