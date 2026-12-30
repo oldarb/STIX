@@ -1,5 +1,7 @@
 # STIX
 
+custom: ['https://cash.app/$bradloo', 'https://venmo.com/u/YourVenmoHandle']
+
 **WEB VERSION** **https://stixcontroller.netlify.app/** **FIRMWARE DOWNLOAD AND UPDATE IS REQUIRED FOR ALL FEATURES TO WORK** 
 
 Some features are limited to the desktop app, have issues? DM me on TikTok @bradlo_
