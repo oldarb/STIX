@@ -2,8 +2,6 @@
 
 ***STIX will always be free to use. Donations are never expected or required, but if the app has been helpful and you'd like to support future updates and controller support, anything is genuinely appreciated:*** ☕ ***[Support STIX on Ko-fi](https://ko-fi.com/bradlo)***
 
-**WEB VERSION** **https://stixcontroller.netlify.app/** **FIRMWARE DOWNLOAD AND UPDATE IS REQUIRED FOR ALL FEATURES TO WORK** 
-
 Some features are limited to the desktop app, have issues? DM me on TikTok @bradlo_
 
 Custom firmware and Windows configurator for the **GameSir G7 Pro 8K PC**.
